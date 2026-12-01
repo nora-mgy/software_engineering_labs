@@ -124,3 +124,22 @@ Topics covered:
 
 Folder:
 `week-8-express-album-api`
+
+## Week 9 - Client/Server Chat Application
+
+In this lab I practised connecting a React frontend to an Express backend to create a basic chatbot.
+
+Topics covered:
+- Setting up separate client and server projects
+- Creating an Express server
+- Creating a POST API endpoint
+- Sending requests using fetch()
+- Using async and await
+- Sending and receiving JSON data
+- Managing input and message history with useState()
+- Displaying user messages and server responses using .map()
+- Running the frontend and backend simultaneously
+- Styling the chat interface with CSS
+
+Folder:
+`week-9-basic-chat`
